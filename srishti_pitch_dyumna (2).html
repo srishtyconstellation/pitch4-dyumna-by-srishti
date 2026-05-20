@@ -1,0 +1,195 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.deck{font-family:var(--font-sans);max-width:660px;margin:0 auto;padding:1rem 0 2rem}
+.slide{border-radius:16px;overflow:hidden;margin-bottom:12px;border:none}
+.slide-header{padding:0.55rem 1.75rem;display:flex;justify-content:space-between;align-items:center}
+.slide-num{font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;opacity:0.75}
+.slide-inner{padding:1.75rem 2rem 2rem}
+.tag{display:inline-block;font-size:10px;font-weight:500;letter-spacing:0.09em;text-transform:uppercase;padding:3px 10px;border-radius:20px;margin-bottom:1rem;opacity:0.85}
+.h1{font-size:30px;font-weight:500;line-height:1.18;margin-bottom:0.75rem}
+.h2{font-size:16px;font-weight:500;margin-bottom:0.4rem}
+.body{font-size:14px;line-height:1.78}
+.divider{height:0.5px;margin:1.4rem 0;opacity:0.2}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:1.25rem 0}
+.stat{border-radius:12px;padding:1rem;text-align:center;opacity:0.92}
+.stat-n{font-size:26px;font-weight:500;display:block;margin-bottom:3px}
+.stat-l{font-size:11px;opacity:0.75}
+.pbox{border-radius:12px;padding:0.9rem 1.1rem;margin-bottom:9px;display:flex;gap:12px;align-items:flex-start}
+.picon{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;opacity:0.9}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:1.1rem}
+.scard{border-radius:12px;padding:1rem}
+.slabel{font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;opacity:0.65}
+.stitle{font-size:14px;font-weight:500;margin-bottom:4px;line-height:1.4}
+.sbody{font-size:13px;line-height:1.6;opacity:0.8}
+.orow{display:flex;gap:10px;align-items:center;padding:0.7rem 0;border-bottom-width:0.5px;border-bottom-style:solid}
+.orow:last-child{border-bottom:none}
+.ocheck{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px}
+.cta{border-radius:14px;padding:1.5rem 1.75rem;text-align:center;margin-bottom:1rem}
+.cta-big{font-size:19px;font-weight:500;line-height:1.4;margin-bottom:0.6rem}
+.qblock{border-left-width:3px;border-left-style:solid;padding:0.75rem 1rem;border-radius:0 8px 8px 0;margin-top:1rem}
+.contact-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:1rem}
+.ctag{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:500}
+
+.s1-bg{background:#1a1a2e} .s1-hd{background:#16213e} .s1-tx{color:#e8e8f5} .s1-tx2{color:#a8a8c8} .s1-tag{background:#7f77dd22;color:#afa9ec;border:1px solid #534ab755} .s1-stat{background:#ffffff10} .s1-div{background:#ffffff}
+.s2-bg{background:#0f2027} .s2-hd{background:#0a1a20} .s2-tx{color:#e8f5f0} .s2-tx2{color:#7fc8b0} .s2-tag{background:#1d9e7522;color:#5dcaa5;border:1px solid #1d9e7555} .s2-pb{background:#ffffff08} .s2-pi{background:#1d9e7522}
+.s3-bg{background:#2d1b69} .s3-hd{background:#1e1047} .s3-tx{color:#f0ecff} .s3-tx2{color:#c4b8f0} .s3-tag{background:#ffffff15;color:#ebe5ff;border:1px solid #ffffff25} .s3-sc{background:#ffffff10} .s3-div{background:#ffffff}
+.s4-bg{background:#1a0a2e} .s4-hd{background:#120720} .s4-tx{color:#f5e8ff} .s4-tx2{color:#c4a0e8} .s4-tag{background:#d4537e22;color:#ed93b1;border:1px solid #d4537e44} .s4-ob{border-color:#ffffff15} .s4-oc{background:#d4537e33;color:#ed93b1}
+.s5-bg{background:#0a2010} .s5-hd{background:#061508} .s5-tx{color:#e8f5ec} .s5-tx2{color:#7ec89a} .s5-tag{background:#63992222;color:#97c459;border:1px solid #63992244} .s5-cta{background:#ffffff0d} .s5-q{border-color:#639922} .s5-ct{background:#ffffff12;color:#c0dd97}
+</style>
+
+<div class="deck">
+
+<div class="slide s1-bg">
+  <div class="slide-header s1-hd">
+    <span class="slide-num s1-tx2">01 — the pitch</span>
+    <span class="slide-num s1-tx2">dyumna madan × srishti</span>
+  </div>
+  <div class="slide-inner">
+    <div class="tag s1-tag">content strategy proposal</div>
+    <div class="h1 s1-tx">Your content has the story.<br>It's missing the system.</div>
+    <p class="body s1-tx2">I didn't come to ask for a chance. I came with the work already done. Here's what I built for you — and why it matters.</p>
+    <div class="divider s1-div"></div>
+    <div class="stat-row">
+      <div class="stat s1-stat"><span class="stat-n s1-tx">2</span><span class="stat-l s1-tx2">series concepts ready</span></div>
+      <div class="stat s1-stat"><span class="stat-n s1-tx">3</span><span class="stat-l s1-tx2">hooks rewritten</span></div>
+      <div class="stat s1-stat"><span class="stat-n s1-tx">1</span><span class="stat-l s1-tx2">full content audit done</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide s2-bg">
+  <div class="slide-header s2-hd">
+    <span class="slide-num s2-tx2">02 — the diagnosis</span>
+    <span class="slide-num s2-tx2">what i see</span>
+  </div>
+  <div class="slide-inner">
+    <div class="tag s2-tag">the gap</div>
+    <div class="h2 s2-tx" style="font-size:19px;margin-bottom:1.1rem">You're showing the outcome. Not the ride.</div>
+    <div class="pbox s2-pb">
+      <div class="picon s2-pi"><i class="ti ti-trending-up" style="font-size:15px;color:#5dcaa5" aria-hidden="true"></i></div>
+      <div><div class="h2 s2-tx" style="font-size:14px">outcome-heavy content</div><p class="body s2-tx2" style="font-size:13px">Every video shows where you got. People don't follow for the destination — they follow to feel the journey.</p></div>
+    </div>
+    <div class="pbox s2-pb">
+      <div class="picon s2-pi"><i class="ti ti-users" style="font-size:15px;color:#5dcaa5" aria-hidden="true"></i></div>
+      <div><div class="h2 s2-tx" style="font-size:14px">audience too narrow</div><p class="body s2-tx2" style="font-size:13px">Your story can reach everyone — founders, students, anyone figuring life out. The framing just isn't there yet.</p></div>
+    </div>
+    <div class="pbox s2-pb">
+      <div class="picon s2-pi"><i class="ti ti-player-play" style="font-size:15px;color:#5dcaa5" aria-hidden="true"></i></div>
+      <div><div class="h2 s2-tx" style="font-size:14px">hooks aren't stopping the scroll</div><p class="body s2-tx2" style="font-size:13px">The first 3 seconds decide everything. Most videos are losing people before they even start listening.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide s3-bg">
+  <div class="slide-header s3-hd">
+    <span class="slide-num s3-tx2">03 — the ideas</span>
+    <span class="slide-num s3-tx2">what i've built</span>
+  </div>
+  <div class="slide-inner">
+    <div class="tag s3-tag">ready to execute</div>
+    <div class="h2 s3-tx" style="font-size:19px;margin-bottom:0.3rem">Two series. Built around your actual story.</div>
+    <p class="body s3-tx2" style="font-size:13px">Not templates. Not trends. Ideas that only work because they're yours.</p>
+    <div class="sgrid">
+      <div class="scard s3-sc">
+        <div class="slabel s3-tx2">series 01</div>
+        <div class="stitle s3-tx">"The 21-year-old who's figuring it out"</div>
+        <p class="sbody s3-tx2">Raw, behind-the-scenes, emotionally honest. The confusion, the pivots, the real stuff — not just the wins.</p>
+      </div>
+      <div class="scard s3-sc">
+        <div class="slabel s3-tx2">series 02</div>
+        <div class="stitle s3-tx">"I built my first startup at 14 — here's what I'd do different"</div>
+        <p class="sbody s3-tx2">Educational storytelling rooted in your story. Mass appeal. Goes way beyond your founder audience.</p>
+      </div>
+    </div>
+    <div class="divider s3-div"></div>
+    <div class="h2 s3-tx" style="font-size:14px;margin-bottom:4px">+ hook rewrites on 3 of your recent videos</div>
+    <p class="body s3-tx2" style="font-size:13px">Restructured the opening using the 3-second rule. Ready to show you before vs after.</p>
+  </div>
+</div>
+
+<div class="slide s4-bg">
+  <div class="slide-header s4-hd">
+    <span class="slide-num s4-tx2">04 — who i am</span>
+    <span class="slide-num s4-tx2">srishti</span>
+  </div>
+  <div class="slide-inner">
+    <div class="tag s4-tag">the person behind this</div>
+    <div class="h2 s4-tx" style="font-size:19px;margin-bottom:1rem">A jack of all trades — and that's exactly the point.</div>
+    <div class="orow s4-ob">
+      <div class="ocheck s4-oc"><i class="ti ti-check" aria-hidden="true"></i></div>
+      <div><span style="font-size:14px;font-weight:500;color:#f5e8ff">Graphics</span><span style="font-size:13px;color:#c4a0e8;margin-left:8px">— visual language, aesthetics, making content look premium</span></div>
+    </div>
+    <div class="orow s4-ob">
+      <div class="ocheck s4-oc"><i class="ti ti-check" aria-hidden="true"></i></div>
+      <div><span style="font-size:14px;font-weight:500;color:#f5e8ff">Communication</span><span style="font-size:13px;color:#c4a0e8;margin-left:8px">— how ideas travel, how audiences think, what makes a message stick</span></div>
+    </div>
+    <div class="orow s4-ob">
+      <div class="ocheck s4-oc"><i class="ti ti-check" aria-hidden="true"></i></div>
+      <div><span style="font-size:14px;font-weight:500;color:#f5e8ff">Robotics</span><span style="font-size:13px;color:#c4a0e8;margin-left:8px">— I think in systems. I build end-to-end. No surface-level work.</span></div>
+    </div>
+    <div class="orow s4-ob">
+      <div class="ocheck s4-oc"><i class="ti ti-check" aria-hidden="true"></i></div>
+      <div><span style="font-size:14px;font-weight:500;color:#f5e8ff">Content strategy</span><span style="font-size:13px;color:#c4a0e8;margin-left:8px">— one of many things I do. when I do something, I go all in.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="slide s5-bg">
+  <div class="slide-header s5-hd">
+    <span class="slide-num s5-tx2">05 — the ask</span>
+    <span class="slide-num s5-tx2">one conversation</span>
+  </div>
+  <div class="slide-inner">
+    <div class="tag s5-tag">let's talk</div>
+    <div class="cta s5-cta">
+      <div class="cta-big s5-tx">Can we hop on a call or meet up?<br>I want to walk you through all of this.</div>
+      <p class="body s5-tx2" style="font-size:13px;max-width:400px;margin:0 auto">Everything above is yours regardless — no strings. I just want the chance to show you what working together could actually look like.</p>
+    </div>
+    <div class="qblock s5-q" style="background:#ffffff08">
+      <p style="font-size:13px;color:#7ec89a;font-style:italic;margin-bottom:6px">you asked — "has anyone actually figured out how to hire the right people?"</p>
+      <p style="font-size:14px;font-weight:500;color:#e8f5ec;line-height:1.6">I think the right person shows up already doing the work, before they're even hired.</p>
+      <p style="font-size:13px;color:#7ec89a;margin-top:4px">so here I am. :)</p>
+    </div>
+    <div class="contact-row">
+      <span class="ctag s5-ct"><i class="ti ti-brand-instagram" style="font-size:15px" aria-hidden="true"></i> @srv_nght</span>
+      <span class="ctag s5-ct"><i class="ti ti-mail" style="font-size:15px" aria-hidden="true"></i> srishtyconstellation@gmail.com</span>
+      <span class="ctag s5-ct"><i class="ti ti-phone" style="font-size:15px" aria-hidden="true"></i> 9532796608</span>
+    </div>
+    <p style="text-align:center;font-size:11px;color:#7ec89a;margin-top:10px;opacity:0.6">— Srishti &nbsp;·&nbsp; also on ig: @srishti._.stil</p>
+  </div>
+</div>
+
+<div style="text-align:center;margin-top:1.25rem">
+  <button onclick="
+    const t=`Subject: made something for you before even asking
+
+hey Dyumna,
+
+skipped the intro and just did the work.
+
+here's what i've already got for you —
+
+→ a full content audit
+→ 2 series ideas built around your story
+   · 'the 21-year-old who's figuring it out' (raw, relatable, emotional)
+   · 'i built my first startup at 14 — here's what i'd do different' (educational, mass reach)
+→ hook rewrites on 3 of your recent videos
+
+one thing i noticed — you're showing the outcome, not the ride. that's the gap between where you are and mass reach.
+
+a bit about me: i work in graphics, communication and robotics. content strategy is just one of the things i do — but when i do something, i go all in.
+
+all of this is yours regardless. i just want the chance to walk you through everything i've brainstormed — can we hop on a quick call or meet?
+
+p.s. you asked 'has anyone figured out how to hire the right people?' — i think the right person shows up already doing the work. so here i am :)
+
+— Srishti
+ig: @srv_nght
+mail: srishtyconstellation@gmail.com
+ph: 9532796608`;
+    navigator.clipboard.writeText(t).then(()=>{this.textContent='copied ✓';setTimeout(()=>this.textContent='copy email version ↗',2000)});
+  " style="font-size:13px;padding:7px 20px;cursor:pointer;margin-right:8px">copy email version ↗</button>
+</div>
+
+</div>
